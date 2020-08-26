@@ -72,11 +72,11 @@ De derde week van februari is er krokusvakantie. Dan is er geen les.
 
 <table>
 <tr><th>Maandag</th><th>Woensdag</th></tr>
-<tr>1<td></td><td></td></tr>
-<tr>8<td></td><td></td></tr>
-<tr>15<td></td><td>17</td></tr>
-<tr>22<td></td><td></td></tr>
-<tr>29<td></td><td>31</td></tr>
+<tr><td>1</td><td></td></tr>
+<tr><td>8</td><td></td></tr>
+<tr><td>15</td><td>17</td></tr>
+<tr><td>22</td><td></td></tr>
+<tr><td>29</td><td>31</td></tr>
 </table>
 
 In maart eindigt de module C# 2.
@@ -107,8 +107,8 @@ In maart eindigt de module C# 2.
 
 <table>
 <tr><th>Maandag</th><th>Woensdag</th></tr>
-<tr>7<td></td><td></td></tr>
-<tr>14<td></td><td></td></tr>
+<tr><td>7</td><td></td></tr>
+<tr><td>14</td><td></td></tr>
 <tr><td colspan=2>(indienen 20 mei)</td><td></td></tr>
 <tr><td colspan=2>28 <a href="Eindproef">Eindproef</a></td></tr>
 </table>
