@@ -22,4 +22,6 @@ Evaluatie:
 
 # Module Begeleiding eindproef
 
+In deze module proberen we zo veel mogelijk eindproeven tot een goed einde te brengen.
+
 Evaluatie: enkel aanwezigheden.
