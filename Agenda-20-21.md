@@ -79,11 +79,11 @@ De derde week van februari is er krokusvakantie. Dan is er geen les.
 <tr><td>29</td><td>31</td></tr>
 </table>
 
-In maart eindigt de module C# 2.
+_**In maart eindigt de module C# 2.**_
 
 # April 21
 
-<span style="color:red;font-weight:bold;">In april begint de module Begeleiding Eindproef.</span>
+_**In april begint de module Begeleiding Eindproef**_
 
 <table>
 <tr><th>Maandag</th><th>Woensdag</th></tr>
