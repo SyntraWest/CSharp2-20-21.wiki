@@ -10,7 +10,8 @@ Deze wiki wordt ook tijdens de lessen gebruikt.
  - [[Afwezigheden]]
  - [[Agenda 20-21]]
  - [[Taken]] die je verwacht wordt te voltooien
- - [Lesonderwerpen]: vind je een overzicht per les (of enkele opeenvolgende lessen)
+ - [[Lesonderwerpen]]: hier vind je een overzicht per les (of enkele opeenvolgende lessen)
+ - [[Leerpad]]: hier kan je een overzicht van de leerstof vinden dat per thema is ingedeeld
 
 ## Inhoud
 
