@@ -31,6 +31,7 @@ Alle contactmomenten vinden plaats van 18:30 tot 22:00.
 <tr><td colspan="2">(herfstvakantie)</td></tr>
 <tr><td>9</td><td></td></tr>
 <tr><td>16</td><td>18</td></tr>
+<tr><td colspan="2">(geen les)</td></tr>
 <tr><td>30</td><td></td></tr>
 </table>
 
