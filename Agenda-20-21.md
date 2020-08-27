@@ -97,9 +97,9 @@ _**In april begint de module Begeleiding Eindproef**_
 <table>
 <tr><th>Maandag</th><th>Woensdag</th></tr>
 <tr><td>3</td><td></td></tr>
-<tr><td>10</td><td></td></tr>
-<tr><td>17</td><td></td></tr>
-<tr><td>(pinkstermaandag)</td><td></td></tr>
+<tr><td>10</td><td>12 (ind. Coaching Business)</td></tr>
+<tr><td>17</td><td>19 (ind. Coaching Business)</td></tr>
+<tr><td>(pinkstermaandag)</td><td>26 (ind. coaching EP?)</td></tr>
 <tr><td>31</td><td></td></tr>
 </table>
 
@@ -107,6 +107,7 @@ _**In april begint de module Begeleiding Eindproef**_
 
 <table>
 <tr><th>Maandag</th><th>Woensdag</th></tr>
+<tr><td></td><td>2 (ind. coaching EP?)</td></tr>
 <tr><td>7</td><td></td></tr>
 <tr><td>14</td><td></td></tr>
 <tr><td colspan=2>(indienen 20 mei)</td><td></td></tr>
