@@ -1,6 +1,10 @@
-# C#
+# Leerpad
 
-## De taal C#
+![Leerpad](../Leerpad-Csharp2-20-21.svg)
+
+## C#
+
+### De taal C#
 
  * class, struct, interfaces, overerving
  * abstract, virtual, sealed

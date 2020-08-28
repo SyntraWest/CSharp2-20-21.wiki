@@ -1,6 +1,8 @@
+# Taken
+
 <a href="https://nl.wikipedia.org/wiki/Steen_van_Rosetta"><img alt="Steen van Rosetta (Bron: Wikipedia)" align="right" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/260px-Rosetta_Stone.JPG" /></a>
 
-# Taak 1: Rosetta
+## Taak 1: Rosetta
 
 De [Steen van Rosetta](https://nl.wikipedia.org/wiki/Steen_van_Rosetta) stelde archeologen in staat te beginnen met het ontcijferen van Egyptische hiëroglyphen.
 

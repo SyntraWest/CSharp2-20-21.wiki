@@ -1,4 +1,6 @@
-# Discord
+# Online platformen
+
+## Discord
 
 [website](https://discord.com/)
 
@@ -10,7 +12,7 @@ Je hebt een account nodig op Discord om ermee te kunnen werken.
 
 Je hebt een uitnodiging nodig om toegang te krijgen tot de Discord server voor deze opleiding. Als je meerdere Discord accounts hebt (bv. omdat je verschillende toestellen tegelijk gebruikt), kan je meerdere uitnodigingen vragen.
 
-# GitHub
+## GitHub
 
 Met dit platform ben je al sinds vorig jaar vertrouwd.
 
@@ -19,7 +21,6 @@ Met dit platform ben je al sinds vorig jaar vertrouwd.
 
 Voor de meeste [opdrachten](Taken) wordt ook gevraagd via GitHub een oplossing in te dienen.
 
-# Moodle
+## Moodle
 
 Via [Moodle](https://moodle.syntrawest.be/) kan je toegang krijgen tot nog een aantal hulpbronnen.
- 
