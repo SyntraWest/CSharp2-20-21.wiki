@@ -1,6 +1,6 @@
 # Leerpad
 
-![Leerpad](https://vanoosten.be/user/pages/05.img/Leerpad-Csharp2-20-21.svg)
+![Leerpad](https://vanoosten.be/user/pages/img/Leerpad-Csharp2-20-21.svg)
 
 ## C#
 
