@@ -37,3 +37,9 @@ Naast omzetten van en naar verschillende formaten kunnen we de gegevens op versc
  - Na het beëindigen van ingave van woorden of uitdrukkingen: geef alles weer op de console-uitvoer.
    - Eerste lijn: alle talen, met een tab van elkaar gescheiden
    - Volgende lijnen: alle uitdrukkingen, met een tab van elkaar gescheiden
+
+## Taak rosetta 2
+
+Maak gebruik van de klasse `RosettaTabel`, die je in een aparte class library implementeert, in plaats van `List<string>` voor de talen.
+
+Breid de implementatie van `RosettaTabel` uit om ook de woorden in verschillende talen te kunnen toevoegen.
