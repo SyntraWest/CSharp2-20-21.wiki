@@ -14,9 +14,7 @@ Je hebt een uitnodiging nodig om toegang te krijgen tot de Discord server voor d
 
 ### Uitnodigingen
 
- - https://discord.gg/mkPVXF
- - https://discord.gg/fUWtCj
- - https://discord.gg/HVcK5Y
+https://discord.gg/Gmcvcp
 
 
 ## GitHub
