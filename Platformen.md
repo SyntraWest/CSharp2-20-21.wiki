@@ -12,6 +12,13 @@ Je hebt een account nodig op Discord om ermee te kunnen werken.
 
 Je hebt een uitnodiging nodig om toegang te krijgen tot de Discord server voor deze opleiding. Als je meerdere Discord accounts hebt (bv. omdat je verschillende toestellen tegelijk gebruikt), kan je meerdere uitnodigingen vragen.
 
+### Uitnodigingen
+
+https://discord.gg/mkPVXF
+https://discord.gg/fUWtCj
+https://discord.gg/HVcK5Y
+
+
 ## GitHub
 
 Met dit platform ben je al sinds vorig jaar vertrouwd.
