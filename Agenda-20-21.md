@@ -103,6 +103,6 @@ _**In april begint de module Begeleiding Eindproef**_
 <tr><td></td><td>2 (ind. coaching EP?)</td></tr>
 <tr><td>7</td><td></td></tr>
 <tr><td>14</td><td></td></tr>
-<tr><td colspan=2>(indienen 20 mei)</td><td></td></tr>
+<tr><td colspan=2>(indienen 20 juni)</td><td></td></tr>
 <tr><td colspan=2>28 <a href="Eindproef">Eindproef</a></td></tr>
 </table>
