@@ -14,7 +14,7 @@ Je hebt een uitnodiging nodig om toegang te krijgen tot de Discord server voor d
 
 ### Uitnodigingen
 
-https://discord.gg/Gmcvcp
+Stuur een vriendschapsverzoek naar pvoosten#5362.
 
 
 ## GitHub
