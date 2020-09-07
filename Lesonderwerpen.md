@@ -5,3 +5,12 @@
  * Inleiding voor het tweede jaar
  * Accounts voor GitHub en Discord instellen
  * Taak 1: Rosetta
+
+We hebben de .NET API browser bekeken. Die browser geeft een overzicht van welke klassen er meegeleverd worden met welke .NET-edities. De klasse String hebben we wat meer in detail bekeken.
+
+We hebben een class library gemaakt. Class libraries zijn nodig om dezelfde code en dezelfde dlls in verschillende applicaties te kunnen gebruiken. Een alternatief zou zijn een kopie maken van de te hergebruiken code, maar dan kom je in de problemen als die code moet veranderen. Als je kan vermijden dat je op verschillende plaatsen dezelfde code moet wijzigen is dat meestal een goed idee.
+
+Huiswerk voor maandag 14/9:
+
+ - Bekijk de documentatie van de klasse `System.String`.
+ - Probeer taken 1 en 2 af te werken
