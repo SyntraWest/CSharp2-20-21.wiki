@@ -24,3 +24,7 @@ Voor de meeste [opdrachten](Taken) wordt ook gevraagd via GitHub een oplossing i
 ## Moodle
 
 Via [Moodle](https://moodle.syntrawest.be/) kan je toegang krijgen tot nog een aantal hulpbronnen.
+
+## Digi4U
+
+
