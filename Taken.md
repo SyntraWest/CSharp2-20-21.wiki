@@ -2,7 +2,7 @@
 
 <a href="https://nl.wikipedia.org/wiki/Steen_van_Rosetta"><img alt="Steen van Rosetta (Bron: Wikipedia)" align="right" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/260px-Rosetta_Stone.JPG" /></a>
 
-## Taak 1: Rosetta
+## Onderwerp Rosetta
 
 De [Steen van Rosetta](https://nl.wikipedia.org/wiki/Steen_van_Rosetta) stelde archeologen in staat te beginnen met het ontcijferen van Egyptische hiëroglyphen.
 
@@ -26,3 +26,14 @@ Naast omzetten van en naar verschillende formaten kunnen we de gegevens op versc
  * Versturen over het netwerk via TCP of UDP
  * Voorstellen en bewerken van de tabel in WPF
  
+
+## Taak Rosetta 1
+
+ - Maak een console-applicatie in Repl.it of in Visual Studio
+ - Het programma start met te vragen naar welke talen je wil gebruiken:
+   - Laat de gebruiker talen ingeven tot die "STOP" heeft ingegeven
+ - Na het invoeren van de talen is het tijd om de woorden of uitdrukkingen in te geven. Laat die ook lijn per lijn ingeven, telkens 1 woord of uitdrukking in alle talen
+ - Zorg dat het ingeven van woorden of uitdrukkingen op de een of andere manier kan worden beëindigd.
+ - Na het beëindigen van ingave van woorden of uitdrukkingen: geef alles weer op de console-uitvoer.
+   - Eerste lijn: alle talen, met een tab van elkaar gescheiden
+   - Volgende lijnen: alle uitdrukkingen, met een tab van elkaar gescheiden
