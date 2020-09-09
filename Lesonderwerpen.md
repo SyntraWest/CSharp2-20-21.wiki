@@ -2,6 +2,14 @@
 
 ## 14/9/20
 
+ * System.IO:
+   * streams, readers en writers
+   * try/catch/finally
+   * exceptions
+   * encoding
+
+## 9/9/20
+
  * Review code van Luc
  * OO principes:
    * Abstractie
