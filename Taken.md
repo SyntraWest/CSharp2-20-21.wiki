@@ -43,3 +43,14 @@ Naast omzetten van en naar verschillende formaten kunnen we de gegevens op versc
 Maak gebruik van de klasse `RosettaTabel`, die je in een aparte class library implementeert, in plaats van `List<string>` voor de talen.
 
 Breid de implementatie van `RosettaTabel` uit om ook de woorden in verschillende talen te kunnen toevoegen.
+
+## Taak rosetta 3
+
+Maak een console-applicatie waarmee je een rosetta-tabel in tekstformaat kan opslaan en openen.
+
+    rosetta.exe <invoer> <uitvoer>
+
+leest van _invoer_ en schrijft naar _uitvoer_.
+Als _invoer_ "-" is, lees je van standaardinvoer, zoals in de eerste opdracht. Als _uitvoer_ "-" is, schrijf je naar standaarduitvoer, zoals in opdracht 1.
+
+Als je niet naar de standaarduitvoer schrijft, open je het bestand met `Process.Start(...)`
