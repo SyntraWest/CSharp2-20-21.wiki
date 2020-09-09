@@ -26,6 +26,8 @@ Met dit platform ben je al sinds vorig jaar vertrouwd.
 
 Voor de meeste [opdrachten](Taken) wordt ook gevraagd via GitHub een oplossing in te dienen.
 
+Maak een private repository op je eigen GitHub-profiel en nodig _pvoosten_ uit als _Collaborator_
+
 ## Moodle
 
 Via [Moodle](https://moodle.syntrawest.be/) kan je toegang krijgen tot nog een aantal hulpbronnen.
