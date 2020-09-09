@@ -1,5 +1,16 @@
 # Lesonderwerpen
 
+## 14/9/20
+
+ * Review code van Luc
+ * OO principes:
+   * Abstractie
+   * Polymorfisme
+   * Overerving
+   * Inkapseling
+ * Verschil tussen class en struct, heap en stack
+ * Process, File en Directory
+
 ## 7/9/20
 
  * Inleiding voor het tweede jaar
