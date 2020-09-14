@@ -1,15 +1,32 @@
 # Lesonderwerpen
 
+## 21/9/20
+
+### Topics
+
+ * HTML tabellen
+ * Tekstbestand omzetten naar html.
+ * Een NuGet package gebruiken
+ * Library om met html te werken: [HtmlAgilityPack](https://www.nuget.org/packages/HtmlAgilityPack/)
+
 ## 14/9/20
 
-C# Notes for professionals:
+### Huiswerk
+
+ * Opdracht op punten
+ * Lees de hieronder vermelde hoofdstukken uit C# Notes for professionals door.
+ * Probeer [Rosetta, taak 3](Taken#taak-rosetta-3) te maken.
+
+### C# Notes for professionals:
  * Hoofdstuk 60 (using statement)
  * Hoofdstuk 62 (IDisposable en using)
  * Hoofdstuk 76 (Exception handling)
  * Hoofdstuk 97 (File and stream I/O)
  * Hoofdstuk 109 (Using streams)
 
- * System.IO:
+### Topics
+
+System.IO:
    * streams, readers en writers
    * try/catch/finally
    * exceptions
