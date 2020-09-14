@@ -2,6 +2,13 @@
 
 ## 14/9/20
 
+C# Notes for professionals:
+ * Hoofdstuk 60 (using statement)
+ * Hoofdstuk 62 (IDisposable en using)
+ * Hoofdstuk 76 (Exception handling)
+ * Hoofdstuk 97 (File and stream I/O)
+ * Hoofdstuk 109 (Using streams)
+
  * System.IO:
    * streams, readers en writers
    * try/catch/finally
