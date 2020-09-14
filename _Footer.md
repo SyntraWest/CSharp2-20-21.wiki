@@ -5,4 +5,5 @@
 
  * [C# Programming Guide (Microsoft)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/)
  * [C# notes for professionals, gratis e-book](https://goalkicker.com/CSharpBook/)
-   * HTML5 en CSS zijn ook goede boeken op goalkicker.com
+ * [HTML5 notes for professionals](https://goalkicker.com/HTML5Book/)
+ * [CSS notes for professionals](https://goalkicker.com/CSSBook/)
