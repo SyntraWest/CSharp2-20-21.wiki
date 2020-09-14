@@ -1,3 +1,10 @@
+# Opdracht 2: Rosetta taken 1 en 2 afwerken
+
+Tegen de volgende les (21/9/20)
+
+ * 10pt. Werk de console-applicatie uit [opdracht 1](Taken#taak-rosetta-1) af. Zorg dat ik die niet kan laten crashen.
+ * 10pt. Maak de [library uit opdracht 2](Taken#taak-rosetta-2). Gebruik die in de console-applicatie van [opdracht 1](Taken#taak-rosetta-1)
+
 # Opdracht 1: platformen
 
  * 5pt. Maak verbinding op Discord tegen 9/9/2020 om 22:00
