@@ -13,7 +13,7 @@
 
 ### Huiswerk
 
- * Opdracht op punten
+ * [Opdracht op punten](Opdrachten-op-punten#opdracht-2-rosetta-taken-1-en-2-afwerken)
  * Lees de hieronder vermelde hoofdstukken uit C# Notes for professionals door.
  * Probeer [Rosetta, taak 3](Taken#taak-rosetta-3) te maken.
 
