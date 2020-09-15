@@ -28,6 +28,8 @@ Voor de meeste [opdrachten](Taken) wordt ook gevraagd via GitHub een oplossing i
 
 Maak een private repository op je eigen GitHub-profiel en nodig _pvoosten_ uit als _Collaborator_
 
+[Video: GitHub repo aanmaken](https://www.youtube.com/embed/ZbXwzd_MqkA)
+
 ## Moodle
 
 Via [Moodle](https://moodle.syntrawest.be/) kan je toegang krijgen tot nog een aantal hulpbronnen.
