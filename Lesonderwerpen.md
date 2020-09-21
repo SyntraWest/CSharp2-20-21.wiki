@@ -2,12 +2,21 @@
 
 ## 21/9/20
 
+### Interessant
+
+Van feedback op je eigen werk of dat van anderen leer je het meest.
+
+### Opdracht + huiswerk
+
+ * [Taak rosetta 3](Taken#taak-rosetta-3)
+ * [Taak rosetta 4](Taken#taak-rosetta-4)
+
 ### Topics
 
  * [HTML tabellen + Voorbeelden](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Html)
  * Een NuGet package gebruiken
  * Library om met html te werken: [HtmlAgilityPack](https://www.nuget.org/packages/HtmlAgilityPack/)
- * Tekstbestand omzetten naar html.
+ * Voorbeeld lezen van de links op 1 plaats in menu van Wikipedia-pagina.
 
 ## 14/9/20
 
