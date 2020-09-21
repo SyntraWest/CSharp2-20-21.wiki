@@ -4,10 +4,10 @@
 
 ### Topics
 
- * HTML tabellen
- * Tekstbestand omzetten naar html.
+ * [HTML tabellen + Voorbeelden](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Html)
  * Een NuGet package gebruiken
  * Library om met html te werken: [HtmlAgilityPack](https://www.nuget.org/packages/HtmlAgilityPack/)
+ * Tekstbestand omzetten naar html.
 
 ## 14/9/20
 
