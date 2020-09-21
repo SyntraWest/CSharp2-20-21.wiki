@@ -1,4 +1,4 @@
 * [[Home]] 
-* [Volgende les](Lesonderwerpen#14920)
+* [Volgende les](Lesonderwerpen)
 * [Huidige taak](Taken#taak-rosetta-3)
 * [[Opdrachten op punten]]
