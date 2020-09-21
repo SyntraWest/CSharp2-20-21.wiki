@@ -2,14 +2,12 @@
 
 ## 21/9/20
 
-### Interessant
-
-Van feedback op je eigen werk of dat van anderen leer je het meest.
 
 ### Opdracht + huiswerk
 
  * [Taak rosetta 3](Taken#taak-rosetta-3)
  * [Taak rosetta 4](Taken#taak-rosetta-4)
+ * Lezen: HTML5 for professionals, eerste 10 hoofdstukken
 
 ### Topics
 
@@ -17,6 +15,10 @@ Van feedback op je eigen werk of dat van anderen leer je het meest.
  * Een NuGet package gebruiken
  * Library om met html te werken: [HtmlAgilityPack](https://www.nuget.org/packages/HtmlAgilityPack/)
  * Voorbeeld lezen van de links op 1 plaats in menu van Wikipedia-pagina.
+
+### Interessant
+
+Van feedback op je eigen werk of dat van anderen leer je het meest.
 
 ## 14/9/20
 
