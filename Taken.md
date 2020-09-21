@@ -54,3 +54,10 @@ leest van _invoer_ en schrijft naar _uitvoer_.
 Als _invoer_ "-" is, lees je van standaardinvoer, zoals in de eerste opdracht. Als _uitvoer_ "-" is, schrijf je naar standaarduitvoer, zoals in opdracht 1.
 
 Als je niet naar de standaarduitvoer schrijft, open je het bestand met `Process.Start(...)`
+
+## Taak Rosetta 4
+
+Maak een html-bestand waarvan de inhoud een Rosettatabel voorstelt in een html-tabel.
+
+Gebruik HtmlAgilityPack om de tabel te lezen.
+
