@@ -1,5 +1,22 @@
 # Lesonderwerpen
 
+## 28/9/20
+
+### Topics
+
+Feedback opdracht op punten:
+ * Meer kennis over Git is nodig. Enkel met git push indienen.
+ * Iedereen altijd zelfde locatie van de solution in repository. Moet in de opdracht vermeld zijn.
+
+Git
+ * Git (lokaal)
+   * command line
+   * Team Explorer
+   * staging, commit, push, pull, branch, merge
+ * GitHub als remote repository
+
+Een interface implementeren (Rosetta.Interfaces)
+
 ## 21/9/20
 
 
