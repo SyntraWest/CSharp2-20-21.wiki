@@ -61,3 +61,18 @@ Maak een html-bestand waarvan de inhoud een Rosettatabel voorstelt in een html-t
 
 Gebruik HtmlAgilityPack om de tabel te lezen.
 
+## Taak Rosetta 5
+
+Maak een implementatie van de interfaces in het project `Rosetta.Interfaces`:
+
+ * Maak een project `Rosetta.Impl`
+   * Projecttype: .NET Standard 2.0 class library
+   * RosettaTabel is hier de enige publieke klasse.
+   * RosettaTabel implementeert de interface `IRosettaTabel`
+   * Gebruik overal de namespace `Rosetta.Impl`
+ * Maak een project `Rosetta.IO`
+   * Projecttype: .NET Standard 2.0 class library
+   * RosettaIoFactory is hier de enige publieke klasse, en implementeert `IRosettaIoFactory`
+   * Gebruik overal in het project de namespace Rosetta.IO.
+
+
