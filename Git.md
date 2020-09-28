@@ -6,3 +6,9 @@
 
 ### Team Explorer (in Visual Studio)
 
+## Acties
+
+ * Nieuwe repository maken
+   * Team Explorer > Local Git repositories > New
+ 
+
