@@ -3,7 +3,7 @@
 
 Alle contactmomenten vinden plaats van 18:30 tot 22:00.
 
-Als je de opdracht indient die op de vooropgestelde deadline, ben je officieel aanwezig voor die sessie. Je moet niet aanwezig zijn op zaterdagen!
+Als je de opdracht (uit [[Opdrachten op punten]]) indient die op de vooropgestelde deadline, ben je officieel aanwezig voor die sessie. Je moet niet aanwezig zijn op zaterdagen!
 
 <table>
 <tr><th colspan="3">September 20</th></tr>
