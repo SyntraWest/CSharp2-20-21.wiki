@@ -7,6 +7,7 @@
 
  * ~Tegen de volgende les (21/9/20)~ Tegen 3/10/20 8:30
  * In branch _master_
+ * Enkel broncode, geen `bin` en `obj` directories
  * In directory `Opdrachten/Rosetta2` &rarr; mag maar 1 solution bevatten!
  * Telt mee voor "aanwezigheden" online opdrachten (zie [[Agenda 20-21]])
 
