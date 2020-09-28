@@ -8,7 +8,13 @@
 
 ## Acties
 
- * Nieuwe repository maken
-   * Team Explorer > Local Git repositories > New
+ * Nieuwe repository maken: init
+ * add en andere manieren om te stagen
+ * commit
+ * branch
+ * merge
+ * push
+ * pull
+ * fetch
  
 
