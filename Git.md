@@ -16,5 +16,7 @@
  * push
  * pull
  * fetch
+
+<img src="https://github.com/SyntraWest/CSharp2-20-21/blob/RosettaInterfaceImplLesvoorbeeld/Git/Git%20uitleg.svg"></img>
  
 
