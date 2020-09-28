@@ -8,7 +8,7 @@ Feedback opdracht op punten:
  * Meer kennis over Git is nodig. Enkel met git push indienen.
  * Iedereen altijd zelfde locatie van de solution in repository. Moet in de opdracht vermeld zijn.
 
-Git
+[[Git]]
  * Git (lokaal)
    * command line
    * Team Explorer
