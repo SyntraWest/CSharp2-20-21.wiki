@@ -4,6 +4,7 @@
 
  * Feedback opdracht op punten
  * [[Zichtbaarheid]] in C#: private, internal, public, protected
+ * [Indexers](https://github.com/SyntraWest/CSharp2-20-21/blob/master/Rosetta/VoorbeeldIndexers/Program.cs)
 
 ## 28/9/20
 
