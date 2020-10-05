@@ -1,5 +1,10 @@
 # Lesonderwerpen
 
+## 5/10/20
+
+ * Feedback opdracht op punten
+ * [[Zichtbaarheid]] in C#: private, internal, public, protected
+
 ## 28/9/20
 
 ### Topics
