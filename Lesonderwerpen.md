@@ -1,5 +1,9 @@
 # Lesonderwerpen
 
+## 12/10/20
+
+[ADO.NET](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Rosetta/VoorbeeldAdoDotNet)
+
 ## 5/10/20
 
  * Feedback opdracht op punten
