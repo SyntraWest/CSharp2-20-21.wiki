@@ -4,7 +4,7 @@
 
  + [Extension methods](https://youtu.be/7_gNAkJLFvo)
  + Dapper
- + CRUD oefening: todo-lijsten
+ + CRUD oefening: [todo-lijsten](https://github.com/SyntraWest/CSharp2-20-21/tree/master/TodoLijst/TodoLijst)
 
 ## 12/10/20
 
