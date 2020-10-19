@@ -2,7 +2,7 @@
 
 ## 19/10/20
 
- + Extension methods
+ + [Extension methods](https://youtu.be/7_gNAkJLFvo)
  + Dapper
  + CRUD oefening: todo-lijsten
 
