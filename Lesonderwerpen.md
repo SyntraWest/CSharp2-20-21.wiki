@@ -1,5 +1,10 @@
 # Lesonderwerpen
 
+## 26/10/20
+
+ + Todo-lijsten: opdracht GUI maken
+ + Opdracht torens van Hanoi
+
 ## 19/10/20
 
  + [Extension methods](https://youtu.be/7_gNAkJLFvo)
