@@ -2,7 +2,12 @@
 
  * Maak een Todo-applicatie volgens het ontwerp in [[Taken#onderwerp-todo-lijsten]]
  * Dien in in de directory `Opdrachten/Todolijsten` in je private repository
- * ...
+ * De applicatie maakt gebruik van een databank
+ * MVVM levert meer punten op dan werken met events en event handlers
+
+## Indienen
+
+Tegen 16 november.
 
 # Opdracht 2: Rosetta taken 1 en 2 afwerken
 
