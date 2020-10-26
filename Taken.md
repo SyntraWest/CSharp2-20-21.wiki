@@ -27,7 +27,7 @@ Naast omzetten van en naar verschillende formaten kunnen we de gegevens op versc
  * Voorstellen en bewerken van de tabel in WPF
  
 
-## Taak Rosetta 1
+### Taak Rosetta 1
 
  - Maak een console-applicatie in Repl.it of in Visual Studio
  - Het programma start met te vragen naar welke talen je wil gebruiken:
@@ -38,13 +38,13 @@ Naast omzetten van en naar verschillende formaten kunnen we de gegevens op versc
    - Eerste lijn: alle talen, met een tab van elkaar gescheiden
    - Volgende lijnen: alle uitdrukkingen, met een tab van elkaar gescheiden
 
-## Taak rosetta 2
+### Taak rosetta 2
 
 Maak gebruik van de klasse `RosettaTabel`, die je in een aparte class library implementeert, in plaats van `List<string>` voor de talen.
 
 Breid de implementatie van `RosettaTabel` uit om ook de woorden in verschillende talen te kunnen toevoegen.
 
-## Taak rosetta 3
+### Taak rosetta 3
 
 Maak een console-applicatie waarmee je een rosetta-tabel in tekstformaat kan opslaan en openen.
 
@@ -55,13 +55,13 @@ Als _invoer_ "-" is, lees je van standaardinvoer, zoals in de eerste opdracht. A
 
 Als je niet naar de standaarduitvoer schrijft, open je het bestand met `Process.Start(...)`
 
-## Taak Rosetta 4
+### Taak Rosetta 4
 
 Maak een html-bestand waarvan de inhoud een Rosettatabel voorstelt in een html-tabel.
 
 Gebruik HtmlAgilityPack om de tabel te lezen.
 
-## Taak Rosetta 5
+### Taak Rosetta 5
 
 Maak een implementatie van de interfaces in het project `Rosetta.Interfaces`:
 
@@ -74,5 +74,17 @@ Maak een implementatie van de interfaces in het project `Rosetta.Interfaces`:
    * Projecttype: .NET Standard 2.0 class library
    * RosettaIoFactory is hier de enige publieke klasse, en implementeert `IRosettaIoFactory`
    * Gebruik overal in het project de namespace Rosetta.IO.
+
+## Onderwerp Todo-lijsten
+
+Gebruik een databank om een WPF-applicatie met TODO-lijsten te implementeren.
+
+![ontwerp GUI todo-lijsten](https://github.com/SyntraWest/CSharp2-20-21/raw/master/TodoLijst/ontwerp%20GUI.svg)
+
+## Onderwerp torens van Hanoi
+
+Je krijgt een opdracht in je private repository. De opdracht is om alle unit tests te laten slagen.
+
+
 
 
