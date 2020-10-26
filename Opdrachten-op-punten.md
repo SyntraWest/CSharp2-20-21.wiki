@@ -1,3 +1,9 @@
+# Opdracht 3: Todo-lijsten
+
+ * Maak een Todo-applicatie volgens het ontwerp in [[Taken#onderwerp-todo-lijsten]]
+ * Dien in in de directory `Opdrachten/Todolijsten` in je private repository
+ * ...
+
 # Opdracht 2: Rosetta taken 1 en 2 afwerken
 
  * 10pt. Werk de console-applicatie uit [opdracht 1](Taken#taak-rosetta-1) af. Zorg dat ik die niet kan laten crashen.
