@@ -1,3 +1,18 @@
+# Opdracht 4: Torens van Hanoi
+
+Er is een opdracht toegevoegd aan jullie private repository
+
+ + in de directory `Opdrachten/WpfExampleHanoi`
+ + Voeg enkel code toe aan het project `TowerOfHanoi.Model`
+ + Zorg dat alle unit tests slagen
+ + Er zijn **123** tests in totaal
+ + Als de helft van de tests slaagt begin je punten te krijgen, voor 60% die slagen krijg je 20%, voor 75% van de tests krijg je 50% van de punten en als alle tests slagen krijg je alle punten (zelfs al werkt de WPF-applicatie nog niet)
+
+## Indienen
+
+ + Tegen 21 november 2020 om 12:00.
+ + Telt mee voor "aanwezigheden" online opdrachten (zie [[Agenda 20-21]])
+
 # Opdracht 3: Todo-lijsten
 
  * Maak een Todo-applicatie volgens het ontwerp in [[Taken#onderwerp-todo-lijsten]]
@@ -7,7 +22,7 @@
 
 ## Indienen
 
-Tegen 16 november.
+Tegen 16 november 18:00.
 
 # Opdracht 2: Rosetta taken 1 en 2 afwerken
 
