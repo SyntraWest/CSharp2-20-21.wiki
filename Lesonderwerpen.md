@@ -1,5 +1,11 @@
 # Lesonderwerpen
 
+## 9/11/20
+
+ + Review van applicaties: TODO en Hanoi
+ + MVVM Light: alternatief voor zelf implementeren van INotifyPropertyChanged en ICommand
+ + Tips voor testen van applicaties
+
 ## 26/10/20
 
  + Todo-lijsten: opdracht GUI maken
