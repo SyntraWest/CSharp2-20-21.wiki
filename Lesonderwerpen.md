@@ -1,5 +1,15 @@
 # Lesonderwerpen
 
+## 18/11/20
+
+CSS (Cascading Style Sheets)
+ + [Voorbeelden](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Html)
+ + Boek: CSS Notes for Professionals (link onderaan alle pagina's)
+
+## 16/11/20
+
+Verder werken aan Hanoi-opgave.
+
 ## 9/11/20
 
  + Review van applicaties: TODO en Hanoi
