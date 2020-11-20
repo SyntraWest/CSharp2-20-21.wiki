@@ -1,5 +1,10 @@
 # Lesonderwerpen
 
+## 30/11/20
+
+ + Bootstrap
+ + Een eerste webapplicatie (demo)
+
 ## 18/11/20
 
 CSS (Cascading Style Sheets)
