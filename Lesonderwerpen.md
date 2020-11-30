@@ -1,9 +1,13 @@
 # Lesonderwerpen
 
-## 30/11/20
+## 7/12/20
 
  + Bootstrap
  + Een eerste webapplicatie (demo)
+
+## 30/11/20
+
+ + Een heel korte inleiding tot javascript
 
 ## 18/11/20
 
