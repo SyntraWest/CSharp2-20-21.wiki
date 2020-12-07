@@ -2,8 +2,9 @@
 
 ## 7/12/20
 
- + Bootstrap
- + Een eerste webapplicatie (demo)
+ + [HTTP en client/server](https://github.com/SyntraWest/CSharp2-20-21/raw/master/images/Browser-en-server.svg)
+ + Een eerste webapplicatie
+ + Oefenen met ASP.NET Core apps maken.
 
 ## 30/11/20
 
