@@ -2,7 +2,7 @@
 
 ## 7/12/20
 
- + [HTTP en client/server](https://github.com/SyntraWest/CSharp2-20-21/raw/master/images/Browser-en-server.svg)
+ + [[HTTP en client/server]]
  + Een eerste webapplicatie
  + Oefenen met ASP.NET Core apps maken.
 
