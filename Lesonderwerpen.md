@@ -1,5 +1,6 @@
 # Lesonderwerpen
 ## 16/12/20
+[Codevoorbeelden van tijdens de les](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Webapps/WebappMetHtmlFormsVorbeeld)
 
  - HTML forms
  - GET en POST ontvangen in ASP.NET Core
