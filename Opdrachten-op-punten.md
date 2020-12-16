@@ -1,3 +1,17 @@
+# Opdracht 5: Layout van een webapplicatie
+
+Maak de lay-out van een webapplicatie met enkele pagina's
+
+ + in de directory `Opdrachten/Bootstrap`
+ + Maak een ASP.NET Core applicatie met Model-View-Controller
+ + Gebruik Bootstrap voor de indeling en de layout
+ + Kies zelf een applicatie met minstens 3 pagina's en minstens 2 formulieren, of gebruik dezelfde opgave als voor de TODO-applicatie
+
+## Indienen
+
+ + Tegen 9 januari 2020 om 12:00.
+ + Telt mee voor "aanwezigheden" online opdrachten (zie [[Agenda 20-21]])
+
 # Opdracht 4: Torens van Hanoi
 
 Er is een opdracht toegevoegd aan jullie private repository
