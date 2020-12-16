@@ -1,4 +1,14 @@
 # Lesonderwerpen
+## 16/12/20
+
+ - HTML forms
+ - GET en POST ontvangen in ASP.NET Core
+ - Opdracht voor januari
+
+
+## 14/12/20
+
+Module IT Markt
 
 ## 7/12/20
 
