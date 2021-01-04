@@ -3,7 +3,7 @@
 ## 4/1/21
 
  * Elkaars projecten bekijken
- * Tag helpers
+ * [Tag helpers](https://docs.microsoft.com/nl-nl/aspnet/core/mvc/views/tag-helpers/built-in/?view=aspnetcore-5.0#built-in-aspnet-core-tag-helpers)
  * Groepen maken voor eindproject
 
 ## 16/12/20
