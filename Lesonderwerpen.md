@@ -1,5 +1,18 @@
 # Lesonderwerpen
 
+## 18/1/21 en 20/1/21
+
+ * delegates, event
+ * Action, Func, lambda expressions, toepassing in bv. Startup.cs
+ * Meer details over dependency injection in ASP.NET Core
+ * Dependency injection in views
+
+## 11/1/21
+
+ * Evaluatie opdracht Bootstrap
+ * Een object toevoegen met dependency injection
+ * Een model gebruiken in een view met `@model ModelType` en `return View(model);` 
+
 ## 4/1/21
 
  * Elkaars projecten bekijken
