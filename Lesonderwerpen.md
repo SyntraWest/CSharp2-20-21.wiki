@@ -6,6 +6,7 @@
  * Action, Func, lambda expressions, toepassing in bv. Startup.cs
  * Meer details over dependency injection in ASP.NET Core
  * Dependency injection in views
+ * Per groep verderwerken aan de opdracht 
 
 ## 11/1/21
 
