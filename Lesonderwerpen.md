@@ -1,5 +1,11 @@
 # Lesonderwerpen
 
+## 25/1/21
+
+ * Partial views
+ * Oefenen met gebruik van Dapper in MVC
+ * Enkele Linq-queries met Dapper
+
 ## 18/1/21 en 20/1/21
 
  * delegates, event
