@@ -2,7 +2,7 @@
 
 ## 25/1/21
 
- * Partial views
+ * [Partial views](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/partial?view=aspnetcore-5.0)
  * Oefenen met gebruik van Dapper in MVC
  * Enkele Linq-queries met Dapper
 
