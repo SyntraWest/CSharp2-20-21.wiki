@@ -1,5 +1,9 @@
 # Lesonderwerpen
 
+## 1/2/21 en 3/2/21
+
+ * Werken aan opdracht voor zaterdag
+
 ## 25/1/21
 
  * [Partial views](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/partial?view=aspnetcore-5.0)
