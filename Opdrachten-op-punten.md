@@ -1,6 +1,22 @@
 # Opdracht 6: Een minimale webapplicatie in groep
 
+Git repository met
+ - Main branch en branch per persoon of per feature
+ - Commits: minstens 1 van iedereen tegen maandag vóór de les (dit telt voor aanwezigheid van zaterdag 8/2) gemerged in de main/master branch
+ - SQL Server database project (liever onvolledig dan afwezig)
+ - Data ophalen in een controller mbv Dapper
+ - Data uit de DB gebruiken in een view:
+    - Lijst
+    - Detail
+    - Edit
+    - Create
+    - Delete
+    - De views mogen automatisch gegenereerd zijn met Visual Studio
+ - Issues en projecten moeten bijgewerkt zijn in GitHub, minstens 1 issue waaraan gewerkt is. Hoeft niet 100% afgewerkt te zijn.
 
+## Indienen
+ - Maandag 8 februari: per groep vertel en toon je wat tot nu toe gedaan is
+ - Per persoon toon je aan welk(e) issue(s) je hebt gewerkt
 
 # Opdracht 5: Layout van een webapplicatie
 
