@@ -1,3 +1,7 @@
+# Opdracht 6: Een minimale webapplicatie in groep
+
+
+
 # Opdracht 5: Layout van een webapplicatie
 
 Maak de lay-out van een webapplicatie met enkele pagina's
