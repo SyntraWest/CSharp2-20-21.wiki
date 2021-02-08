@@ -1,5 +1,13 @@
 # Lesonderwerpen
 
+## 8/2/2021
+
+ * Eigen werk voorstellen, elkaars werk bekijken
+ * Bespreken gebruik van Dapper met meerdere tabellen
+ * dynamic en [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject?view=net-5.0)
+ * [@inject in views](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/dependency-injection?view=aspnetcore-5.0)
+ * enkele voorbeelden Linq
+
 ## 1/2/21 en 3/2/21
 
  * Werken aan opdracht voor zaterdag
