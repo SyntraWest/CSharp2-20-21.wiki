@@ -4,7 +4,7 @@
 
  * Eigen werk voorstellen, elkaars werk bekijken
  * Bespreken gebruik van Dapper met meerdere tabellen
- * dynamic en [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject?view=net-5.0)
+ * [dynamic](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/using-type-dynamic#:~:text=C%23%204%20introduces%20a%20new,assumed%20to%20support%20any%20operation.) en [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject?view=net-5.0)
  * [@inject in views](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/dependency-injection?view=aspnetcore-5.0)
  * enkele voorbeelden Linq
 
