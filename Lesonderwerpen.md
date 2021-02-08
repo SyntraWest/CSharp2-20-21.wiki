@@ -1,5 +1,10 @@
 # Lesonderwerpen
 
+## 22/2/2021
+
+ * Linq
+ * [[Topics die we nog zullen zien]]
+
 ## 8/2/2021
 
  * Eigen werk voorstellen, elkaars werk bekijken
