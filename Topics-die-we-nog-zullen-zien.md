@@ -3,7 +3,9 @@
 Belangrijk hiervoor zijn basisconcepten van C#:
 
  * Extension methods
- * 
+   * Extension methods van [System.Net.Enumerable](https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable?view=net-5.0)
+ * Func, Action en lambda's
+ * De interfaces IEnumerable<T> en IQueryable<T>
 
 Dit kan je bv. met de [C# programming guide](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/) herhalen
 
