@@ -2,7 +2,7 @@
 
 ## 22/2/2021
 
- * Linq
+ * [Linq](Topics-die-we-nog-zullen-zien#linq)
  * [[Topics die we nog zullen zien]]
 
 ## 8/2/2021
