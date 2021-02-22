@@ -26,7 +26,7 @@
 ## 18/1/21 en 20/1/21
 
  * delegates, event
- * Action, Func, lambda expressions, toepassing in bv. Startup.cs
+ * [Action, Func, lambda expressions, toepassing in bv. Startup.cs](https://github.com/SyntraWest/CSharp2-20-21/tree/master/DelegatesVoorbeeld/DelegatesVoorbeeld)
  * Meer details over dependency injection in ASP.NET Core
  * Dependency injection in views
  * Per groep verderwerken aan de opdracht 
