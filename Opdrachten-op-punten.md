@@ -1,3 +1,13 @@
+# Opdracht 7: Vragen over publieke broncode
+
+Vul het volgende formulier in: https://forms.gle/4vPJJjaphSS6Q4Ss6
+
+# Indienen
+
+ * Je laatste inzending telt.
+ * De opdracht staat op 20 punten
+ * Deze opdracht telt mee voor aanwezigheid op zaterdag 27 februari
+
 # Opdracht 6: Een minimale webapplicatie in groep
 
 Git repository met
