@@ -3,6 +3,7 @@
 
  * Overzicht System.Collections.Generic
    * [Repl.it over Dictionary<T,U>](https://repl.it/@pvoosten/DictionaryVoorbeeld)
+ * Antwoord op https://github.com/SyntraWest/CSharp2-20-21/issues/3
 
 ## 22/2/2021
 
