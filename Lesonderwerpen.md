@@ -1,5 +1,5 @@
 # Lesonderwerpen
-## 24/2/2021
+## 1/3/2021
 
  * Overzicht System.Collections.Generic
    * [Repl.it over Dictionary<T,U>](https://repl.it/@pvoosten/DictionaryVoorbeeld)
