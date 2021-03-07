@@ -1,4 +1,11 @@
 # Lesonderwerpen
+
+## 8/3/2021
+
+ * Oplossingen laatste opdracht
+ * JSON
+ * REST API's
+
 ## 1/3/2021
 
  * Overzicht System.Collections.Generic
