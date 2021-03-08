@@ -8,6 +8,7 @@
 
  * Oplossingen laatste opdracht
  * [JSON](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Json/JsonConsoleApp/JsonConsoleApp)
+ * [[Oefeningen JSON]]
 
 ## 1/3/2021
 
