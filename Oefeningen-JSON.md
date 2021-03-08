@@ -32,5 +32,19 @@ Probeer zowel in JavaScript als in C#:
 }
 ```
 
+# Voorbeeld 2
+```
+{
+  "Id" : 1095,
+  "Naam" : "Jeroen Groothals",
+  "Gehuwd" : false
+}
+```
+
+ * Parse het json fragment in C# en schrijf een zin met de informatie in het document voluit in de console. 
+   * Gebruik eerst `dynamic`
+   * Maak daarna een klasse in C# waarmee je het JSON-fragment kan parsen
+
+
 
 
