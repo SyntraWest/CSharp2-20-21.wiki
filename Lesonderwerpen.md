@@ -1,10 +1,13 @@
 # Lesonderwerpen
 
+## 15/3/2021
+
+ * REST API's
+
 ## 8/3/2021
 
  * Oplossingen laatste opdracht
- * JSON
- * REST API's
+ * [JSON](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Json/JsonConsoleApp/JsonConsoleApp)
 
 ## 1/3/2021
 
