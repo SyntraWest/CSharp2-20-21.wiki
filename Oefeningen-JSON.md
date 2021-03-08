@@ -1,6 +1,6 @@
 De voorbeelden komen van [Json.org](https://json.org/example.html)
 
-# voorbeeld 1
+# Voorbeeld 1
 
 Probeer zowel in JavaScript als in C#:
 
