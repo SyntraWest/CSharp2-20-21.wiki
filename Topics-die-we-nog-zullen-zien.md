@@ -25,6 +25,7 @@ https://www.json.org/json-en.html
 ## Wat is een REST api? 
 
 https://youtu.be/7YcW25PHnAA?list=PLpSrqkkR7G7ivVe_pNUz6TqBZajTj4GyA
+
 https://youtu.be/FOZtRzY5x8E
 
 ## Een REST api maken met ASP.NET Core (en gebruiken)
