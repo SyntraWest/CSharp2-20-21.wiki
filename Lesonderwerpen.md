@@ -3,7 +3,8 @@
 ## 17/2/2021
 
  * Zelf een API maken met ASP.NET Core
- * [Referentie](https://github.com/SyntraWest/CSharp2-20-21/wiki/Topics-die-we-nog-zullen-zien#een-rest-api-maken-met-aspnet-core-en-gebruiken)
+ * [Links naar YouTube video's](https://github.com/SyntraWest/CSharp2-20-21/wiki/Topics-die-we-nog-zullen-zien#een-rest-api-maken-met-aspnet-core-en-gebruiken)
+ * [Voorbeeldcode](https://github.com/SyntraWest/CSharp2-20-21/tree/master/Webapps/KleineApi)
 
 ## 15/3/2021
 
